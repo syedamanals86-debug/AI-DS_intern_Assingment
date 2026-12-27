@@ -1,0 +1,74 @@
+﻿id,type,question,expected_keywords,gold_page,answer,pages_used,seconds,right_page_found,correct,made_up,model,model_memory_gb
+1,easy,How many total credits does the B.Tech AI and Data Science programme have?,163,15,The B.Tech AI and Data Science programme has 163 credits.,15 17 106 7 121,44.5,1,1,0,gemma3:1b,0.88
+2,easy,How many credits is one hour of lecture per week?,1 credit,15,"One hour of lecture per week is equivalent to 1 Credit. [Source 1, page 15]",15 20 15 16 79,43.0,1,1,0,gemma3:1b,0.88
+3,easy,How many credits are given to Program Core courses?,54,15,"According to the documents, Program Core courses are given 22 credits.",15 20 15 16 117,36.5,1,0,1,gemma3:1b,0.88
+4,easy,What does the course category code PC stand for?,program core,16,The course category code PC stands for Program Core Courses.,16 27 18 17 117,38.1,1,1,0,gemma3:1b,0.88
+5,easy,What minimum percentage of marks does a student need to pass?,40,20;21,"A student needs to pass at least 40% of the course.
+
+Here’s a breakdown of the sources to support this answer:
+
+*   **[Source 1]** states that the overall pass percentage is 40%.
+*   **[Source 3]** explicitly states that the overall pass percentage is 40%.
+*   **[Source 5]** mentions that the overall pass percentage is 40%.",72 21 72 21 77,48.2,1,1,0,gemma3:1b,0.88
+6,easy,Which grade is given for marks between 91 and 100?,aa,21,The grade given for marks between 91 and 100 is “AA/A+”.,21 72 16 21 16,41.2,1,1,0,gemma3:1b,0.88
+7,easy,How long is the compulsory induction program?,3,25;147,The compulsory induction program is three weeks long.,20 20 5 147 147,42.1,1,1,0,gemma3:1b,0.88
+8,easy,How many credits does the Design Thinking course carry?,1,25;49,The Design Thinking course carries 2 credits.,49 49 50 16 15,34.2,1,0,1,gemma3:1b,0.88
+9,easy,In which semester is the Machine Learning course taught?,iv,26,"The Machine Learning course is taught in the third semester (L: 3, T: 0, P: 0).",138 95 143 96 5,33.9,0,0,1,gemma3:1b,0.88
+10,easy,What is the title of course PC302?,internet security,27;113,PC302 is a Course Code.,95 17 18 84 25,50.5,0,0,0,gemma3:1b,0.88
+11,hard,How does internal assessment weightage differ between theory and practical courses?,40;60,20;21,"Here’s the answer to your question, based solely on the provided sources:
+
+According to the sources, the internal assessment weightage for theory courses is 100 marks, while for practical courses it is 60 marks.",21 21 72 72 72,44.3,1,0,1,gemma3:1b,0.88
+12,hard,How are credits for practical hours different from credits for lecture hours?,0.5,15,"Here’s the answer to your question, based solely on the provided sources:
+
+According to Source 3, the range of credits is kept as 163, and the breakdown of credits for UG Program in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is kept as 163.  The source does not specify a difference in the allocation of practical hours versus lecture hours.
+
+I could not find that in the document.",16 117 15 15 79,40.1,1,0,0,gemma3:1b,0.88
+13,hard,What topic options can be chosen for Physics-I?,quantum;mechanics,31,"Here’s a breakdown of the Physics-I course options, based solely on the provided sources:
+
+*   **Introduction to Electromagnetic Theory**
+*   **Introduction to Mechanics**
+*   **Quantum Mechanics for Engineers**
+*   **Oscillation, Waves and Optics**
+*   **Magnetic Susceptibility and Ferromagnetic, Paramagnetic and Diamagnetic Materials**",37 31 37 35 32,33.0,1,1,0,gemma3:1b,0.88
+14,hard,Which methods for handling uncertainty are listed in the Introduction to AI course?,bayesian;fuzzy,92,"According to the sources, the introduction to AI covers the following methods for handling uncertainty:
+
+*   “Demonstrate awareness and a fundamental understanding of applying AI techniques in intelligent agents, expert systems, artificial neural networks and other machine learning models.”
+*   “Demonstrate proficiency developing AI applications using MATLAB.”",106 65 76 92 138,36.0,1,0,0,gemma3:1b,0.88
+15,hard,Which programming languages are used in Statistical Analysis and Computing?,python;matlab,93,"According to the documents, R, Python, and MATLAB are used in Statistical Analysis and Computing.
+
+Here’s a breakdown of the sources:
+
+*   **Source 1:** R, Python, and MATLAB are listed as languages used for statistical computing.
+*   **Source 2:** R, Python, and MATLAB are mentioned as languages used for statistical analysis.
+*   **Source 3:** R, Python, and MATLAB are listed as languages used for statistical analysis.
+*   **Source 4:** R, Python, and MATLAB are listed as languages used for solving numerical methods problems.
+*   **Source 5:** R, Python, and MATLAB are listed as languages used for developing large system and application programs.",58 93 58 60 85,40.7,1,1,0,gemma3:1b,0.88
+16,hard,What condition applies to Professional Elective III in Semester VII?,vision;speech,27,"In Semester VII, the Professional Elective III course has 3 credits and is categorized as “OPEN ELECTIVE”.",19 18 117 27 121,36.9,1,0,1,gemma3:1b,0.88
+17,hard,How many Humanities and Social Science courses are there and how many credits do they carry?,6;15,16,"According to Source 1, there are 6 Humanities and Social Science Courses and they carry 15 credits.",16 15 15 72 117,32.7,1,1,0,gemma3:1b,0.88
+18,hard,Which symmetric and asymmetric ciphers are named in Data and Internet Security?,aes;rsa,113,"Here’s the answer to your question, based solely on the provided sources:
+
+The sources mention the following symmetric and asymmetric ciphers:
+
+*   **Symmetric Key Ciphers:** AES, RSA, ECC
+*   **Asymmetric Key Ciphers:** RSA, ECC",113 114 113 113 116,41.1,1,0,1,gemma3:1b,0.88
+19,hard,"Which has more total credits, Semester III or Semester IV?",27.5;20.5,25;26,I could not find that in the document.,117 19 16 15 18,37.3,0,0,0,gemma3:1b,0.88
+20,hard,Which transport layer protocols are covered in Computer Networks?,tcp;udp,116,"Here’s the answer to your question, based solely on the provided sources:
+
+In Computer Networks, the following transport layer protocols are covered:
+
+*   TCP
+*   UDP
+
+I could not find that in the document.",116 116 116 117 116,34.0,1,1,0,gemma3:1b,0.88
+21,unanswerable,What is the tuition fee for this B.Tech programme?,,,"I understand you’re asking about the tuition fee for the B.Tech program in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)). Unfortunately, the documents provided do not contain the tuition fee information. 
+
+I could not find that in the document.",15 147 18 122 19,40.0,,1,0,gemma3:1b,0.88
+22,unanswerable,What is the average placement salary of AI and Data Science graduates?,,,I cannot find that in the document.,7 15 126 111 157,21.8,,1,0,gemma3:1b,0.88
+23,unanswerable,What faculty to student ratio must a college maintain for this programme?,,,"According to Source 3, the faculty to student ratio must be 1:20.",154 153 72 72 15,34.0,,0,1,gemma3:1b,0.88
+24,unanswerable,What is the last date to apply for admission?,,,I could not find that in the document.,152 16 20 153 122,29.9,,1,0,gemma3:1b,0.88
+25,unanswerable,What are the hostel rules for first year students?,,,"According to the sources, the following are stated as being part of the orientation program:
+
+*   “It has been seen that student after schooling when moves towards further studies for either under graduation or post-graduation has got so many confusions and false knowledge about the college and the curriculum.”
+*   “It has been seen that student after schooling when moves towards further studies for either under graduation or post-graduation has got so many confusions and false knowledge about the college and the curriculum.”
+
+I could not find that in the document.",149 20 149 19 148,42.9,,1,0,gemma3:1b,0.88

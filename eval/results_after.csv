@@ -1,0 +1,78 @@
+﻿id,type,question,expected_keywords,gold_page,answer,pages_used,seconds,right_page_found,correct,made_up,model,model_memory_gb
+1,easy,How many total credits does the B.Tech AI and Data Science programme have?,163,15,The B.Tech AI and Data Science programme has 163 credits.,15 17 106 7 121,41.3,1,1,0,gemma3:1b,0.88
+2,easy,How many credits is one hour of lecture per week?,1 credit,15,One hour of lecture per week is equivalent to 1 credit.,15 72 20 18 117,49.4,1,1,0,gemma3:1b,0.88
+3,easy,How many credits are given to Program Core courses?,54,15,"The document states that the total number of credits proposed for the four-year B. Tech/B.E. in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) is kept as 163.
+
+I could not find that in the document.",15 111 3 101 119,32.5,1,0,0,gemma3:1b,0.88
+4,easy,What does the course category code PC stand for?,program core,16,"The course category code PC stands for “Basic Science Courses”.
+
+According to Source 2, “AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 1” states that “Basic Science Courses” comprise 23 credits.
+
+I could not find that in the document.",111 2 15 124 4,25.7,0,0,1,gemma3:1b,0.88
+5,easy,What minimum percentage of marks does a student need to pass?,40,20;21,"According to the sources, a student needs to achieve at least 40% marks individually in both internal assessment and end-semester exams to pass the course.",72 21 15 72 21,54.1,1,1,0,gemma3:1b,0.88
+6,easy,Which grade is given for marks between 91 and 100?,aa,21,"According to the sources, the grade range for marks between 91 and 100 is “AA/A+”.",15 21 11 151 64,60.1,1,1,0,gemma3:1b,0.88
+7,easy,How long is the compulsory induction program?,3,25;147,The compulsory induction program is three weeks long.,20 15 5 20 148,64.0,0,1,0,gemma3:1b,0.88
+8,easy,How many credits does the Design Thinking course carry?,1,25;49,"The Design Thinking course carries 2 credits.
+
+**Source 1, page 49** states “Number of Credits : 1 (L: 0, T: 0, P: 2)”",49 50 49 111 101,39.9,1,0,1,gemma3:1b,0.88
+9,easy,In which semester is the Machine Learning course taught?,iv,26,"The Machine Learning course is taught in the 118 SEMESTER – VII. 
+
+I could not find that in the document.",15 3 123 119 111,29.0,0,0,1,gemma3:1b,0.88
+10,easy,What is the title of course PC302?,internet security,27;113,The document doesn’t specify the title of course PC302. It only discusses the structure of the four-year B.E. program in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)).,111 15 2 124 23,21.8,0,0,0,gemma3:1b,0.88
+11,hard,How does internal assessment weightage differ between theory and practical courses?,40;60,20;21,"Here’s the answer to your question, based solely on the provided sources:
+
+The sources state that for practical courses, the internal assessment weightage is 60%, while for theory courses, it is 40%.  I could not find that in the document.",21 21 72 72 72,10.9,1,1,0,gemma3:1b,0.88
+12,hard,How are credits for practical hours different from credits for lecture hours?,0.5,15,"According to the documents, practical hours are allocated as 0.5 Credit and lecture hours as 1 Credit. [Source 1]
+
+",15 79 16 117 27,38.4,1,1,0,gemma3:1b,0.88
+13,hard,What topic options can be chosen for Physics-I?,quantum;mechanics,31,"According to the documents, Physics-I can be chosen from the following options:
+
+*   Introduction to Electromagnetic Theory
+*   Introduction to Mechanics
+*   Quantum Mechanics for Engineers
+*   Oscillation, Waves and Optics
+
+I could not find that in the document.",37 31 32 37 35,23.4,1,1,0,gemma3:1b,0.88
+14,hard,Which methods for handling uncertainty are listed in the Introduction to AI course?,bayesian;fuzzy,92,"According to the sources, the following methods for handling uncertainty are listed:
+
+*   Bayesian Networks
+*   Dempster-Shafer theory
+*   Fuzzy logic
+*   Neural computational models (Hopfield Nets, Bolzman machines)",106 138 92 92 92,40.6,1,1,0,gemma3:1b,0.88
+15,hard,Which programming languages are used in Statistical Analysis and Computing?,python;matlab,93,"According to the sources, R, Python, and MATLAB are used for statistical analysis and computing. [Source 2] and [Source 5] explicitly mention these languages. [Source 3] and [Source 7] detail the use of these languages in the course content.",83 93 58 58 77,34.6,1,1,0,gemma3:1b,0.88
+16,hard,What condition applies to Professional Elective III in Semester VII?,vision;speech,27,"The AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AIDS)) 118 SEMESTER – VII states that Professional Elective III will be offered as a choice for students.
+
+I could not find that in the document.",15 3 111 101 119,32.3,0,0,0,gemma3:1b,0.88
+17,hard,How many Humanities and Social Science courses are there and how many credits do they carry?,6;15,16,"According to Source 1, there are 6 Humanities and Social Science Courses. Each course carries 15 credits.",16 15 15 72 133,23.0,1,0,1,gemma3:1b,0.88
+18,hard,Which symmetric and asymmetric ciphers are named in Data and Internet Security?,aes;rsa,113,"Here’s the answer to your question, based solely on the provided sources:
+
+In the “Data and Internet Security” course, the following symmetric and asymmetric ciphers are named:
+
+*   **Symmetric Key Ciphers:** AES, RSA, ECC
+*   **Asymmetric Key Ciphers:** RSA, ECC
+
+I could not find that in the document.",113 114 113 113 113,42.6,1,0,1,gemma3:1b,0.88
+19,hard,"Which has more total credits, Semester III or Semester IV?",27.5;20.5,25;26,"Based on the provided sources, **Semester IV has more total credits** than Semester III.
+
+*   Semester IV: 3 + 4 = 7 credits
+*   Semester III: 3 + 5 = 8 credits
+
+Therefore, Semester IV has more credits.",15 117 19 16 15,39.4,0,0,1,gemma3:1b,0.88
+20,hard,Which transport layer protocols are covered in Computer Networks?,tcp;udp,116,"Here are the transport layer protocols covered in Computer Networks, according to the sources:
+
+*   TCP flow control, error control, congestion control, UDP
+*   TCP, UDP",116 116 116 117 116,32.1,1,1,0,gemma3:1b,0.88
+21,unanswerable,What is the tuition fee for this B.Tech programme?,,,"I could not find that in the document. 
+
+The document focuses on the model curriculum for the Computer Science and Engineering program, specifically the structure and credit breakdown for the four-year B.Tech program. It doesn’t provide information about tuition fees. 
+
+",15 101 111 51 87,21.2,,1,0,gemma3:1b,0.88
+22,unanswerable,What is the average placement salary of AI and Data Science graduates?,,,I could not find that in the document.,7 3 1 5 15,27.0,,1,0,gemma3:1b,0.88
+23,unanswerable,What faculty to student ratio must a college maintain for this programme?,,,"According to the document, the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)) 122 SEMESTER – VIII states that the college must maintain a faculty-to-student ratio of 1:20.",101 111 119 15 123,27.3,,0,1,gemma3:1b,0.88
+24,unanswerable,What is the last date to apply for admission?,,,I could not find that in the document.,15 152 133 20 16,33.7,,1,0,gemma3:1b,0.88
+25,unanswerable,What are the hostel rules for first year students?,,,"According to the sources, the following are stated as being part of the orientation program:
+
+*   “Basically, getting information about the rules and regulations of the university which includes do’s and don’ts.”
+*   “It has been seen that student after schooling when moves towards further studies for either under graduation or post-graduation has got so many confusions and false knowledge about the college and the curriculum.”
+
+I could not find that in the document.",149 20 149 19 148,13.3,,1,0,gemma3:1b,0.88

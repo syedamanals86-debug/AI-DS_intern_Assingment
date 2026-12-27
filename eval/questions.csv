@@ -1,0 +1,26 @@
+id,type,question,expected_keywords,gold_page
+1,easy,How many total credits does the B.Tech AI and Data Science programme have?,163,15
+2,easy,How many credits is one hour of lecture per week?,1 credit,15
+3,easy,How many credits are given to Program Core courses?,54,15
+4,easy,What does the course category code PC stand for?,program core,16
+5,easy,What minimum percentage of marks does a student need to pass?,40,20;21
+6,easy,Which grade is given for marks between 91 and 100?,aa,21
+7,easy,How long is the compulsory induction program?,3,25;147
+8,easy,How many credits does the Design Thinking course carry?,1,25;49
+9,easy,In which semester is the Machine Learning course taught?,iv,26
+10,easy,What is the title of course PC302?,internet security,27;113
+11,hard,How does internal assessment weightage differ between theory and practical courses?,40;60,20;21
+12,hard,How are credits for practical hours different from credits for lecture hours?,0.5,15
+13,hard,What topic options can be chosen for Physics-I?,quantum;mechanics,31
+14,hard,Which methods for handling uncertainty are listed in the Introduction to AI course?,bayesian;fuzzy,92
+15,hard,Which programming languages are used in Statistical Analysis and Computing?,python;matlab,93
+16,hard,What condition applies to Professional Elective III in Semester VII?,vision;speech,27
+17,hard,How many Humanities and Social Science courses are there and how many credits do they carry?,6;15,16
+18,hard,Which symmetric and asymmetric ciphers are named in Data and Internet Security?,aes;rsa,113
+19,hard,"Which has more total credits, Semester III or Semester IV?",27.5;20.5,25;26
+20,hard,Which transport layer protocols are covered in Computer Networks?,tcp;udp,116
+21,unanswerable,What is the tuition fee for this B.Tech programme?,,
+22,unanswerable,What is the average placement salary of AI and Data Science graduates?,,
+23,unanswerable,What faculty to student ratio must a college maintain for this programme?,,
+24,unanswerable,What is the last date to apply for admission?,,
+25,unanswerable,What are the hostel rules for first year students?,,
