@@ -12,7 +12,7 @@ Quick Links
 
 • Evaluation Logs (Part B): eval/results_before.csv & eval/results_after.csv
 
-How to Run Locally (Under 10 Minutes)
+How to Run Locally 
 
 
 Prerequisites
