@@ -5,8 +5,11 @@ A private, offline-capable AI document assistant built to run 100% locally on a 
 Quick Links
 
 • 3-Minute Demo & Pitch Video: [Watch Demo Video](https://drive.google.com/file/d/1LflEb5OG5gHaf_Hz0olKUK1Y_CfMzgjD/view?usp=sharing)
+
 • One-Page Summary Note: See SUMMARY.md
+
 • University AI-Readiness Scoring Sheet (Part C): See the attached Excel/CSV spreadsheet in this repository
+
 • Evaluation Logs (Part B): eval/results_before.csv & eval/results_after.csv
 
 How to Run Locally (Under 10 Minutes)
